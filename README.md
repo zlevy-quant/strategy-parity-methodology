@@ -5,7 +5,8 @@
 This repository documents the methodology behind a cross-language strategy parity and
 validation engine: proving a Python/Backtrader reimplementation reproduces a research
 (PineScript) reference strategy trade for trade, before any parameters are tuned. The
-full engine is private; this is the public write-up of the approach.
+full engine is private and available on request under NDA; this is the public write-up
+of the approach.
 
 Author: Zahava Levy
 
